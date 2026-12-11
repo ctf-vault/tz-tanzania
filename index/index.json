@@ -1,4 +1,310 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "UrchinSecAware 2024",
+          "path": "competitions/urchinsecaware/2024",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "code",
+                  "id": "urchinsecaware-2024-main-code-001",
+                  "name": "Heart",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/code/001-heart",
+                  "slug": "001-heart"
+                },
+                {
+                  "category": "code",
+                  "id": "urchinsecaware-2024-main-code-002",
+                  "name": "RedHand",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/code/002-redhand",
+                  "slug": "002-redhand"
+                },
+                {
+                  "category": "code",
+                  "id": "urchinsecaware-2024-main-code-003",
+                  "name": "Syringe",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/code/003-syringe",
+                  "slug": "003-syringe"
+                },
+                {
+                  "category": "crypto",
+                  "id": "urchinsecaware-2024-main-crypto-001",
+                  "name": "ABC_Phonics",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/crypto/001-abc-phonics",
+                  "slug": "001-abc-phonics"
+                },
+                {
+                  "category": "crypto",
+                  "id": "urchinsecaware-2024-main-crypto-002",
+                  "name": "Box",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/crypto/002-box",
+                  "slug": "002-box"
+                },
+                {
+                  "category": "crypto",
+                  "id": "urchinsecaware-2024-main-crypto-003",
+                  "name": "Destination",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/crypto/003-destination",
+                  "slug": "003-destination"
+                },
+                {
+                  "category": "crypto",
+                  "id": "urchinsecaware-2024-main-crypto-004",
+                  "name": "Shifty_Business",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/crypto/004-shifty-business",
+                  "slug": "004-shifty-business"
+                },
+                {
+                  "category": "crypto",
+                  "id": "urchinsecaware-2024-main-crypto-005",
+                  "name": "Tr3ppl3_Stuffs",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/crypto/005-tr3ppl3-stuffs",
+                  "slug": "005-tr3ppl3-stuffs"
+                },
+                {
+                  "category": "crypto",
+                  "id": "urchinsecaware-2024-main-crypto-006",
+                  "name": "Ugomvi",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/crypto/006-ugomvi",
+                  "slug": "006-ugomvi"
+                },
+                {
+                  "category": "crypto",
+                  "id": "urchinsecaware-2024-main-crypto-007",
+                  "name": "WarmUp",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/crypto/007-warmup",
+                  "slug": "007-warmup"
+                },
+                {
+                  "category": "forensics",
+                  "id": "urchinsecaware-2024-main-forensics-001",
+                  "name": "10_Round",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/forensics/001-10-round",
+                  "slug": "001-10-round"
+                },
+                {
+                  "category": "forensics",
+                  "id": "urchinsecaware-2024-main-forensics-002",
+                  "name": "Evil_Park_1",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/forensics/002-evil-park-1",
+                  "slug": "002-evil-park-1"
+                },
+                {
+                  "category": "forensics",
+                  "id": "urchinsecaware-2024-main-forensics-003",
+                  "name": "Log_ical_Part_1",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/forensics/003-log-ical-part-1",
+                  "slug": "003-log-ical-part-1"
+                },
+                {
+                  "category": "forensics",
+                  "id": "urchinsecaware-2024-main-forensics-004",
+                  "name": "Open_Letter",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/forensics/004-open-letter",
+                  "slug": "004-open-letter"
+                },
+                {
+                  "category": "misc",
+                  "id": "urchinsecaware-2024-main-misc-001",
+                  "name": "Etiquette",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/misc/001-etiquette",
+                  "slug": "001-etiquette"
+                },
+                {
+                  "category": "osint",
+                  "id": "urchinsecaware-2024-main-osint-001",
+                  "name": "Clocking_In",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/osint/001-clocking-in",
+                  "slug": "001-clocking-in"
+                },
+                {
+                  "category": "rev",
+                  "id": "urchinsecaware-2024-main-rev-001",
+                  "name": "Drift",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/rev/001-drift",
+                  "slug": "001-drift"
+                },
+                {
+                  "category": "rev",
+                  "id": "urchinsecaware-2024-main-rev-002",
+                  "name": "Lets_Vibe",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/rev/002-lets-vibe",
+                  "slug": "002-lets-vibe"
+                },
+                {
+                  "category": "rev",
+                  "id": "urchinsecaware-2024-main-rev-003",
+                  "name": "Panel",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/rev/003-panel",
+                  "slug": "003-panel"
+                },
+                {
+                  "category": "rev",
+                  "id": "urchinsecaware-2024-main-rev-004",
+                  "name": "bonD",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/rev/004-bond",
+                  "slug": "004-bond"
+                },
+                {
+                  "category": "web",
+                  "id": "urchinsecaware-2024-main-web-001",
+                  "name": "Notee",
+                  "path": "competitions/urchinsecaware/2024/rounds/main/web/001-notee",
+                  "slug": "001-notee"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/urchinsecaware/2024/rounds/main"
+            }
+          ],
+          "year": 2024
+        }
+      ],
+      "id": "urchinsecaware",
+      "name": "UrchinSecAware",
+      "path": "competitions/urchinsecaware"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "UrchinSecTanzaniaNational 2024",
+          "path": "competitions/urchinsectanzanianational/2024",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "urchinsectanzanianational-2024-main-crypto-001",
+                  "name": "47",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/crypto/001-47",
+                  "slug": "001-47"
+                },
+                {
+                  "category": "crypto",
+                  "id": "urchinsectanzanianational-2024-main-crypto-002",
+                  "name": "AZERTY",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/crypto/002-azerty",
+                  "slug": "002-azerty"
+                },
+                {
+                  "category": "crypto",
+                  "id": "urchinsectanzanianational-2024-main-crypto-003",
+                  "name": "BASE_X",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/crypto/003-base-x",
+                  "slug": "003-base-x"
+                },
+                {
+                  "category": "crypto",
+                  "id": "urchinsectanzanianational-2024-main-crypto-004",
+                  "name": "Fair_RSA",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/crypto/004-fair-rsa",
+                  "slug": "004-fair-rsa"
+                },
+                {
+                  "category": "crypto",
+                  "id": "urchinsectanzanianational-2024-main-crypto-005",
+                  "name": "Iron_Dove",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/crypto/005-iron-dove",
+                  "slug": "005-iron-dove"
+                },
+                {
+                  "category": "crypto",
+                  "id": "urchinsectanzanianational-2024-main-crypto-006",
+                  "name": "Simple_XOR",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/crypto/006-simple-xor",
+                  "slug": "006-simple-xor"
+                },
+                {
+                  "category": "forensics",
+                  "id": "urchinsectanzanianational-2024-main-forensics-001",
+                  "name": "Hide_and_Seek",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/forensics/001-hide-and-seek",
+                  "slug": "001-hide-and-seek"
+                },
+                {
+                  "category": "forensics",
+                  "id": "urchinsectanzanianational-2024-main-forensics-002",
+                  "name": "Plugged",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/forensics/002-plugged",
+                  "slug": "002-plugged"
+                },
+                {
+                  "category": "forensics",
+                  "id": "urchinsectanzanianational-2024-main-forensics-003",
+                  "name": "Weird_Sound",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/forensics/003-weird-sound",
+                  "slug": "003-weird-sound"
+                },
+                {
+                  "category": "misc",
+                  "id": "urchinsectanzanianational-2024-main-misc-001",
+                  "name": "Warmup",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/misc/001-warmup",
+                  "slug": "001-warmup"
+                },
+                {
+                  "category": "rev",
+                  "id": "urchinsectanzanianational-2024-main-rev-001",
+                  "name": "Attachment",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/rev/001-attachment",
+                  "slug": "001-attachment"
+                },
+                {
+                  "category": "rev",
+                  "id": "urchinsectanzanianational-2024-main-rev-002",
+                  "name": "Hatari",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/rev/002-hatari",
+                  "slug": "002-hatari"
+                },
+                {
+                  "category": "rev",
+                  "id": "urchinsectanzanianational-2024-main-rev-003",
+                  "name": "Runme",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/rev/003-runme",
+                  "slug": "003-runme"
+                },
+                {
+                  "category": "rev",
+                  "id": "urchinsectanzanianational-2024-main-rev-004",
+                  "name": "Urchin",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/rev/004-urchin",
+                  "slug": "004-urchin"
+                },
+                {
+                  "category": "rev",
+                  "id": "urchinsectanzanianational-2024-main-rev-005",
+                  "name": "Whisper",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/rev/005-whisper",
+                  "slug": "005-whisper"
+                },
+                {
+                  "category": "rev",
+                  "id": "urchinsectanzanianational-2024-main-rev-006",
+                  "name": "Wormhole",
+                  "path": "competitions/urchinsectanzanianational/2024/rounds/main/rev/006-wormhole",
+                  "slug": "006-wormhole"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/urchinsectanzanianational/2024/rounds/main"
+            }
+          ],
+          "year": 2024
+        }
+      ],
+      "id": "urchinsectanzanianational",
+      "name": "UrchinSecTanzaniaNational",
+      "path": "competitions/urchinsectanzanianational"
+    }
+  ],
   "schema_version": "1.0"
 }
