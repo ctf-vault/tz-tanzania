@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: urchinsec-aware-2024
+competition_id: urchinsec-aware
+year: 2024
+name: UrchinSecAware 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-10-26'
+  end: '2024-10-27'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime event 2527
+  url: https://ctftime.org/event/2527/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UrchinSecAware/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

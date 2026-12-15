@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: urchinsec-tanzania-national-2024
+competition_id: urchinsec-tanzania-national
+year: 2024
+name: UrchinSecTanzaniaNational 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-04-27'
+  end: '2024-04-28'
+statistics:
+  participant_count: 18
+  challenge_count: null
+references:
+- title: CTFtime event 2327
+  url: https://ctftime.org/event/2327/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UrchinSecTanzaniaNational/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
